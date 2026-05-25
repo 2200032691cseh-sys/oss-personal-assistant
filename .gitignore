@@ -1,0 +1,20 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.env
+.idea/
+.vscode/
+*.log
+.DS_Store
+
+# Model cache (Hugging Face)
+.cache/
+models/
+
+# Generated at runtime (keep dirs via .gitkeep)
+logs/*.json
+reports/*.png
+reports/evaluation_report.md

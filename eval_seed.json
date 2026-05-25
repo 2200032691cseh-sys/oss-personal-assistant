@@ -1,0 +1,7 @@
+{
+  "seed": 42,
+  "do_sample": false,
+  "temperature": 0.0,
+  "max_new_tokens": 128,
+  "note": "Greedy decoding (do_sample=false) for reproducible eval runs on CPU."
+}
